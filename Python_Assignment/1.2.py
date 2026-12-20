@@ -1,6 +1,6 @@
 
-# Name: Meraj Husain
-# Roll Number: RU-25-10819
+# Name: Ankit Kumar Paswan
+# Roll Number: RU-25-10214
 # Unit: 1
 # Question: 1.2
 
